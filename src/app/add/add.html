@@ -1,0 +1,23 @@
+<div class="container">
+  <h2>Add Two Numbers</h2>
+
+  <div class="input-group">
+    <label>Number 1</label>
+    <input type="number" [(ngModel)]="num1" placeholder="Enter number 1" />
+  </div>
+
+  <div class="input-group">
+    <label>Number 2</label>
+    <input type="number" [(ngModel)]="num2" placeholder="Enter number 2" />
+  </div>
+
+  <button (click)="calculate()" class="btn">Add</button>
+
+  <div class="result" *ngIf="result !== null">
+    Result: <span>{{ result }}</span>
+  </div>
+
+  <div class="error" *ngIf="errorMessage">
+  {{ errorMessage }}
+</div>
+</div>
